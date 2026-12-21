@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these open GLP-1 clinical label or supplement audit datasets, please cite LighterPace."
+title: "GLP-1 Open Clinical Label Adverse Reactions & Companion Supplement Label Audit Datasets (2026)"
+authors:
+  - name: "LighterPace Research Team"
+    website: "https://lighterpace.com"
+version: "2026.12"
+date-released: "2026-12-11"
+license: "CC-BY-4.0"
+url: "https://lighterpace.com/data/"
+keywords:
+  - glp-1
+  - semaglutide
+  - tirzepatide
+  - openfda
+  - dailymed
+  - adverse-reactions
+  - supplement-labels
+  - nutrition
