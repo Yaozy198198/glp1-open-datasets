@@ -1,0 +1,663 @@
+{
+  "dataset": "FDA GLP-1 Side Effects, Trial Incidence & Elimination Half-Life Dataset",
+  "publisher": "LighterPace (https://lighterpace.com)",
+  "license": "CC BY 4.0",
+  "verifiedDate": "2026-12-10",
+  "source": "U.S. Food and Drug Administration Prescribing Information via OpenFDA / DailyMed",
+  "caveat": "Per FDA 21 CFR 201.57, adverse reaction rates from different clinical trials cannot be directly compared across drugs.",
+  "medications": [
+    {
+      "id": "wegovy",
+      "brandName": "Wegovy®",
+      "genericName": "Semaglutide (subcutaneous)",
+      "manufacturer": "Novo Nordisk A/S",
+      "ndaNumber": "NDA215256",
+      "routeAndSchedule": "Once-weekly subcutaneous injection",
+      "primaryIndication": "Chronic weight management & cardiovascular risk reduction",
+      "fdaEffectiveTime": "2024-04-23",
+      "openFdaSetId": "f5e548d0-cc79-4c34-a3f5-e20a5b8b6564",
+      "halfLifeShort": "~1 week (~5–7 weeks in circulation after last 2.4 mg dose)",
+      "halfLifeVerbatim": "With an elimination half-life of approximately 1 week, semaglutide will be present in the circulation for about 5 to 7 weeks after the last dose of 2.4 mg.",
+      "trialTableLabel": "Adult Weight-Management Placebo-Controlled Trials (Table 1)",
+      "doseColumns": [
+        "Placebo (N=1,261)",
+        "Wegovy 2.4 mg (N=2,116)"
+      ],
+      "adverseRates": [
+        {
+          "reaction": "Nausea",
+          "rates": [
+            "16%",
+            "44%"
+          ]
+        },
+        {
+          "reaction": "Diarrhea",
+          "rates": [
+            "16%",
+            "30%"
+          ]
+        },
+        {
+          "reaction": "Vomiting",
+          "rates": [
+            "6%",
+            "24%"
+          ]
+        },
+        {
+          "reaction": "Constipation",
+          "rates": [
+            "11%",
+            "24%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Pain",
+          "rates": [
+            "10%",
+            "20%"
+          ]
+        },
+        {
+          "reaction": "Headache",
+          "rates": [
+            "10%",
+            "14%"
+          ]
+        },
+        {
+          "reaction": "Fatigue",
+          "rates": [
+            "5%",
+            "11%"
+          ]
+        },
+        {
+          "reaction": "Dyspepsia",
+          "rates": [
+            "3%",
+            "9%"
+          ]
+        },
+        {
+          "reaction": "Dizziness",
+          "rates": [
+            "4%",
+            "8%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Distension",
+          "rates": [
+            "5%",
+            "7%"
+          ]
+        },
+        {
+          "reaction": "Eructation (Burping)",
+          "rates": [
+            "<1%",
+            "7%"
+          ]
+        },
+        {
+          "reaction": "Flatulence",
+          "rates": [
+            "4%",
+            "6%"
+          ]
+        },
+        {
+          "reaction": "Gastroesophageal Reflux Disease (GERD)",
+          "rates": [
+            "3%",
+            "5%"
+          ]
+        },
+        {
+          "reaction": "Hair Loss",
+          "rates": [
+            "1%",
+            "3%"
+          ]
+        }
+      ],
+      "keyRatesSummary": {
+        "nauseaMax": "44% (vs 16%)",
+        "diarrheaMax": "30% (vs 16%)",
+        "vomitingMax": "24% (vs 6%)",
+        "constipationMax": "24% (vs 11%)",
+        "fatigueMax": "11% (vs 5%)",
+        "hairLossMax": "3% (vs 1%)"
+      },
+      "officialSourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5e548d0-cc79-4c34-a3f5-e20a5b8b6564"
+    },
+    {
+      "id": "zepbound",
+      "brandName": "Zepbound®",
+      "genericName": "Tirzepatide (GIP/GLP-1 subcutaneous)",
+      "manufacturer": "Eli Lilly and Company",
+      "ndaNumber": "NDA217806",
+      "routeAndSchedule": "Once-weekly subcutaneous injection",
+      "primaryIndication": "Chronic weight management & moderate-to-severe OSA in adults with obesity",
+      "fdaEffectiveTime": "2026-08-28",
+      "openFdaSetId": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+      "halfLifeShort": "~5–6 days",
+      "halfLifeVerbatim": "The elimination half-life is approximately 5-6 days in patients with overweight or obesity, and in patients with OSA and obesity.",
+      "trialTableLabel": "Adult Weight-Management Placebo-Controlled Trials (Table 1)",
+      "doseColumns": [
+        "Placebo (N=958)",
+        "Zepbound 5 mg (N=630)",
+        "Zepbound 10 mg (N=948)",
+        "Zepbound 15 mg (N=941)"
+      ],
+      "adverseRates": [
+        {
+          "reaction": "Nausea",
+          "rates": [
+            "8%",
+            "25%",
+            "29%",
+            "28%"
+          ]
+        },
+        {
+          "reaction": "Diarrhea",
+          "rates": [
+            "8%",
+            "19%",
+            "21%",
+            "23%"
+          ]
+        },
+        {
+          "reaction": "Vomiting",
+          "rates": [
+            "2%",
+            "8%",
+            "11%",
+            "13%"
+          ]
+        },
+        {
+          "reaction": "Constipation",
+          "rates": [
+            "5%",
+            "17%",
+            "14%",
+            "11%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Pain",
+          "rates": [
+            "5%",
+            "9%",
+            "9%",
+            "10%"
+          ]
+        },
+        {
+          "reaction": "Dyspepsia",
+          "rates": [
+            "4%",
+            "9%",
+            "9%",
+            "10%"
+          ]
+        },
+        {
+          "reaction": "Injection Site Reactions",
+          "rates": [
+            "2%",
+            "6%",
+            "8%",
+            "8%"
+          ]
+        },
+        {
+          "reaction": "Fatigue",
+          "rates": [
+            "3%",
+            "5%",
+            "6%",
+            "7%"
+          ]
+        },
+        {
+          "reaction": "Eructation (Burping)",
+          "rates": [
+            "1%",
+            "4%",
+            "5%",
+            "5%"
+          ]
+        },
+        {
+          "reaction": "Hair Loss",
+          "rates": [
+            "1%",
+            "5%",
+            "4%",
+            "5%"
+          ]
+        },
+        {
+          "reaction": "Gastroesophageal Reflux Disease (GERD)",
+          "rates": [
+            "2%",
+            "4%",
+            "4%",
+            "5%"
+          ]
+        },
+        {
+          "reaction": "Flatulence",
+          "rates": [
+            "2%",
+            "3%",
+            "3%",
+            "4%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Distension",
+          "rates": [
+            "2%",
+            "3%",
+            "3%",
+            "4%"
+          ]
+        },
+        {
+          "reaction": "Dizziness",
+          "rates": [
+            "2%",
+            "4%",
+            "5%",
+            "4%"
+          ]
+        }
+      ],
+      "keyRatesSummary": {
+        "nauseaMax": "29% at 10 mg / 28% at 15 mg (vs 8%)",
+        "diarrheaMax": "23% at 15 mg (vs 8%)",
+        "vomitingMax": "13% at 15 mg (vs 2%)",
+        "constipationMax": "17% at 5 mg / 11% at 15 mg (vs 5%)",
+        "fatigueMax": "7% at 15 mg (vs 3%)",
+        "hairLossMax": "5% at 5 & 15 mg (vs 1%)"
+      },
+      "officialSourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+    },
+    {
+      "id": "ozempic",
+      "brandName": "Ozempic®",
+      "genericName": "Semaglutide (subcutaneous)",
+      "manufacturer": "Novo Nordisk A/S",
+      "ndaNumber": "NDA209637",
+      "routeAndSchedule": "Once-weekly subcutaneous injection",
+      "primaryIndication": "Type 2 diabetes mellitus glycemic control & CV/renal risk reduction",
+      "fdaEffectiveTime": "2026-07-30",
+      "openFdaSetId": "42bdd912-2393-44c4-b7e0-47672ca28991",
+      "halfLifeShort": "~1 week (~5 weeks in circulation after last dose)",
+      "halfLifeVerbatim": "With an elimination half-life of approximately 1 week, semaglutide will be present in the circulation for about 5 weeks after the last dose.",
+      "trialTableLabel": "Placebo-Controlled T2DM Clinical Trials (Table 1, ≥5% incidence)",
+      "doseColumns": [
+        "Placebo (N=262)",
+        "Ozempic 0.5 mg (N=260)",
+        "Ozempic 1 mg (N=261)"
+      ],
+      "adverseRates": [
+        {
+          "reaction": "Nausea",
+          "rates": [
+            "6.1%",
+            "15.8%",
+            "20.3%"
+          ]
+        },
+        {
+          "reaction": "Vomiting",
+          "rates": [
+            "2.3%",
+            "5.0%",
+            "9.2%"
+          ]
+        },
+        {
+          "reaction": "Diarrhea",
+          "rates": [
+            "1.9%",
+            "8.5%",
+            "8.8%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Pain",
+          "rates": [
+            "4.6%",
+            "7.3%",
+            "5.7%"
+          ]
+        },
+        {
+          "reaction": "Constipation",
+          "rates": [
+            "1.5%",
+            "5.0%",
+            "3.1%"
+          ]
+        }
+      ],
+      "keyRatesSummary": {
+        "nauseaMax": "20.3% at 1 mg (vs 6.1%)",
+        "diarrheaMax": "8.8% at 1 mg (vs 1.9%)",
+        "vomitingMax": "9.2% at 1 mg (vs 2.3%)",
+        "constipationMax": "5.0% at 0.5 mg / 3.1% at 1 mg (vs 1.5%)",
+        "fatigueMax": "Not in ≥5% Table 1",
+        "hairLossMax": "Not in ≥5% Table 1"
+      },
+      "officialSourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42bdd912-2393-44c4-b7e0-47672ca28991"
+    },
+    {
+      "id": "mounjaro",
+      "brandName": "Mounjaro®",
+      "genericName": "Tirzepatide (GIP/GLP-1 subcutaneous)",
+      "manufacturer": "Eli Lilly and Company",
+      "ndaNumber": "NDA215866",
+      "routeAndSchedule": "Once-weekly subcutaneous injection",
+      "primaryIndication": "Type 2 diabetes mellitus glycemic control",
+      "fdaEffectiveTime": "2026-07-29",
+      "openFdaSetId": "0818426a-53eb-4db7-9609-bbae1e7a3964",
+      "halfLifeShort": "~5 days",
+      "halfLifeVerbatim": "Apparent population mean clearance is 0.061 L/h with an elimination half-life of approximately 5 days, enabling once-weekly dosing.",
+      "trialTableLabel": "Pool of Placebo-Controlled T2DM Trials (Table 1, ≥5% incidence)",
+      "doseColumns": [
+        "Placebo (N=235)",
+        "Mounjaro 5 mg (N=237)",
+        "Mounjaro 10 mg (N=240)",
+        "Mounjaro 15 mg (N=241)"
+      ],
+      "adverseRates": [
+        {
+          "reaction": "Nausea",
+          "rates": [
+            "4%",
+            "12%",
+            "15%",
+            "18%"
+          ]
+        },
+        {
+          "reaction": "Diarrhea",
+          "rates": [
+            "9%",
+            "12%",
+            "13%",
+            "17%"
+          ]
+        },
+        {
+          "reaction": "Decreased Appetite",
+          "rates": [
+            "1%",
+            "5%",
+            "10%",
+            "11%"
+          ]
+        },
+        {
+          "reaction": "Vomiting",
+          "rates": [
+            "2%",
+            "5%",
+            "5%",
+            "9%"
+          ]
+        },
+        {
+          "reaction": "Constipation",
+          "rates": [
+            "1%",
+            "6%",
+            "6%",
+            "7%"
+          ]
+        },
+        {
+          "reaction": "Dyspepsia",
+          "rates": [
+            "3%",
+            "8%",
+            "8%",
+            "5%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Pain",
+          "rates": [
+            "4%",
+            "6%",
+            "5%",
+            "5%"
+          ]
+        }
+      ],
+      "keyRatesSummary": {
+        "nauseaMax": "18% at 15 mg (vs 4%)",
+        "diarrheaMax": "17% at 15 mg (vs 9%)",
+        "vomitingMax": "9% at 15 mg (vs 2%)",
+        "constipationMax": "7% at 15 mg (vs 1%)",
+        "fatigueMax": "Not in ≥5% Table 1",
+        "hairLossMax": "Not in ≥5% Table 1"
+      },
+      "officialSourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0818426a-53eb-4db7-9609-bbae1e7a3964"
+    },
+    {
+      "id": "rybelsus",
+      "brandName": "Rybelsus®",
+      "genericName": "Oral Semaglutide (tablets)",
+      "manufacturer": "Novo Nordisk A/S",
+      "ndaNumber": "NDA213051",
+      "routeAndSchedule": "Once-daily oral tablet",
+      "primaryIndication": "Type 2 diabetes mellitus glycemic control",
+      "fdaEffectiveTime": "2026-01-30",
+      "openFdaSetId": "27f15fac-7d98-4114-a2ec-92494a91da98",
+      "halfLifeShort": "~1 week",
+      "halfLifeVerbatim": "Semaglutide elimination half-life is approximately one week.",
+      "trialTableLabel": "Placebo-Controlled T2DM Trials — Oral Semaglutide Tablets (Table 1)",
+      "doseColumns": [
+        "Placebo (N=362)",
+        "7 mg Tablet (N=356)",
+        "14 mg Tablet (N=356)"
+      ],
+      "adverseRates": [
+        {
+          "reaction": "Nausea",
+          "rates": [
+            "6%",
+            "11%",
+            "20%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Pain",
+          "rates": [
+            "4%",
+            "10%",
+            "11%"
+          ]
+        },
+        {
+          "reaction": "Diarrhea",
+          "rates": [
+            "4%",
+            "9%",
+            "10%"
+          ]
+        },
+        {
+          "reaction": "Decreased Appetite",
+          "rates": [
+            "1%",
+            "6%",
+            "9%"
+          ]
+        },
+        {
+          "reaction": "Vomiting",
+          "rates": [
+            "3%",
+            "6%",
+            "8%"
+          ]
+        },
+        {
+          "reaction": "Constipation",
+          "rates": [
+            "2%",
+            "6%",
+            "5%"
+          ]
+        }
+      ],
+      "keyRatesSummary": {
+        "nauseaMax": "20% at 14 mg (vs 6%)",
+        "diarrheaMax": "10% at 14 mg (vs 4%)",
+        "vomitingMax": "8% at 14 mg (vs 3%)",
+        "constipationMax": "6% at 7 mg / 5% at 14 mg (vs 2%)",
+        "fatigueMax": "Not in ≥5% Table 1",
+        "hairLossMax": "Not in ≥5% Table 1"
+      },
+      "officialSourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27f15fac-7d98-4114-a2ec-92494a91da98"
+    },
+    {
+      "id": "saxenda",
+      "brandName": "Saxenda®",
+      "genericName": "Liraglutide (subcutaneous)",
+      "manufacturer": "Novo Nordisk A/S",
+      "ndaNumber": "NDA206321",
+      "routeAndSchedule": "Once-daily subcutaneous injection",
+      "primaryIndication": "Chronic weight management",
+      "fdaEffectiveTime": "2026-02-25",
+      "openFdaSetId": "3946d389-0926-4f77-a708-0acb8153b143",
+      "halfLifeShort": "~13 hours",
+      "halfLifeVerbatim": "Unlike native GLP-1, liraglutide is stable against metabolic degradation by both peptidases and has a plasma half-life of 13 hours after subcutaneous administration.",
+      "trialTableLabel": "Adult Weight-Management Placebo-Controlled Trials (Table 1)",
+      "doseColumns": [
+        "Placebo (N=1,941)",
+        "Saxenda 3 mg (N=3,384)"
+      ],
+      "adverseRates": [
+        {
+          "reaction": "Nausea",
+          "rates": [
+            "13.8%",
+            "39.3%"
+          ]
+        },
+        {
+          "reaction": "Diarrhea",
+          "rates": [
+            "9.9%",
+            "20.9%"
+          ]
+        },
+        {
+          "reaction": "Constipation",
+          "rates": [
+            "8.5%",
+            "19.4%"
+          ]
+        },
+        {
+          "reaction": "Vomiting",
+          "rates": [
+            "3.9%",
+            "15.7%"
+          ]
+        },
+        {
+          "reaction": "Injection Site Reaction",
+          "rates": [
+            "10.5%",
+            "13.9%"
+          ]
+        },
+        {
+          "reaction": "Headache",
+          "rates": [
+            "12.6%",
+            "13.6%"
+          ]
+        },
+        {
+          "reaction": "Dyspepsia",
+          "rates": [
+            "2.7%",
+            "9.6%"
+          ]
+        },
+        {
+          "reaction": "Fatigue",
+          "rates": [
+            "4.6%",
+            "7.5%"
+          ]
+        },
+        {
+          "reaction": "Dizziness",
+          "rates": [
+            "5.0%",
+            "6.9%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Pain",
+          "rates": [
+            "3.1%",
+            "5.4%"
+          ]
+        },
+        {
+          "reaction": "Gastroesophageal Reflux Disease (GERD)",
+          "rates": [
+            "1.7%",
+            "4.7%"
+          ]
+        },
+        {
+          "reaction": "Abdominal Distension",
+          "rates": [
+            "3.0%",
+            "4.5%"
+          ]
+        },
+        {
+          "reaction": "Eructation (Burping)",
+          "rates": [
+            "0.2%",
+            "4.5%"
+          ]
+        },
+        {
+          "reaction": "Flatulence",
+          "rates": [
+            "2.5%",
+            "4.0%"
+          ]
+        }
+      ],
+      "keyRatesSummary": {
+        "nauseaMax": "39.3% (vs 13.8%)",
+        "diarrheaMax": "20.9% (vs 9.9%)",
+        "vomitingMax": "15.7% (vs 3.9%)",
+        "constipationMax": "19.4% (vs 8.5%)",
+        "fatigueMax": "7.5% (vs 4.6%)",
+        "hairLossMax": "Not in Table 1"
+      },
+      "officialSourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3946d389-0926-4f77-a708-0acb8153b143"
+    }
+  ]
+}
